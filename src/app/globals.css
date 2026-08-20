@@ -2,35 +2,42 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ===== DESIGN TOKENS ===== */
-/* Replace these values with client brand colors */
+/* ===== DESIGN TOKENS — sprayfoamvideo.com ===== */
+/* Vermillion-orange + warm-ochre, more vivid/saturated than prior builds — a media/video-hub
+   energy while staying strictly warm-earth. Simple 2-color system, cream base, deep brown-black
+   dark band. */
 
 @layer base {
 :root {
-  --background: 240 10% 4%;          /* #0a0a0f */
-  --foreground: 214 32% 91%;          /* #e2e8f0 */
+  --background: 40 55% 96%;           /* #FAF4E8 warm cream */
+  --foreground: 24 40% 12%;           /* #2A1B0F deep brown-black text */
 
-  --card: 222 47% 7%;                 /* #0d1117 */
-  --card-foreground: 214 32% 91%;     /* #e2e8f0 */
+  --card: 38 48% 92%;                 /* #F1E4CE */
+  --card-foreground: 24 40% 12%;
 
-  --primary: 217 91% 60%;             /* #3b82f6 — replace with brand */
-  --primary-foreground: 0 0% 100%;    /* #ffffff */
+  --primary: 18 82% 39%;              /* #C1440E vermillion-orange */
+  --primary-dark: 18 80% 29%;         /* #8F3209 */
+  --primary-foreground: 40 55% 97%;
 
-  --secondary: 215 20% 15%;           /* #1e293b */
-  --secondary-foreground: 214 32% 91%;
+  --secondary: 32 44% 84%;            /* #E7D6B8 warm tan */
+  --secondary-foreground: 24 40% 12%;
 
-  --accent: 190 95% 39%;              /* #06b6d4 — replace with brand */
-  --accent-foreground: 0 0% 100%;
+  --accent: 45 76% 45%;               /* #D4A017 warm ochre-yellow */
+  --accent-dark: 42 72% 33%;          /* #9C7710 */
+  --accent-foreground: 24 40% 12%;
 
-  --muted: 215 20% 15%;               /* #1e293b */
-  --muted-foreground: 215 16% 62%;    /* #94a3b8 */
+  --muted: 36 42% 90%;                /* #EEE1CA */
+  --muted-foreground: 26 18% 40%;     /* #7A6A5B */
 
-  --destructive: 0 84% 60%;           /* #ef4444 */
-  --destructive-foreground: 0 0% 100%;
+  --charcoal: 24 45% 9%;              /* #241708 dark contrast band */
+  --charcoal-foreground: 38 45% 90%;  /* #EEE0C9 */
 
-  --border: 215 20% 15%;              /* #1e293b */
-  --input: 215 20% 15%;
-  --ring: 217 91% 60%;                /* same as primary */
+  --destructive: 6 62% 42%;           /* #A83B27 */
+  --destructive-foreground: 40 55% 97%;
+
+  --border: 32 38% 78%;               /* #D9C2A0 */
+  --input: 32 38% 78%;
+  --ring: 18 82% 39%;
 
   --radius: 0.75rem;
 }
@@ -48,6 +55,18 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading), system-ui, sans-serif;
 }
 } /* close @layer base */
+
+/* Filmstrip motif — subtle repeating vertical sprocket-hole pattern for band texture */
+.band-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: radial-gradient(circle, currentColor 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+  background-position: 0 0, 9px 9px;
+}
 
 /* ===== ANIMATIONS ===== */
 
