@@ -6,7 +6,7 @@ import {
   Home,
   Warehouse,
   PanelTop,
-  ArrowUpFromDot,
+  ArrowUpFromLine,
   ExternalLink,
   ArrowRight,
   Phone,
@@ -95,7 +95,7 @@ const GALLERIES: GallerySection[] = [
     ],
   },
   {
-    icon: ArrowUpFromDot,
+    icon: ArrowUpFromLine,
     name: "Roof Deck Projects",
     intro:
       "Roof deck spray foam moves the insulation and air barrier to the underside of the roof deck itself, converting a vented attic into a semi-conditioned space — a structural and thermal change you can see in the finished footage.",

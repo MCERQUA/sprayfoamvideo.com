@@ -6,7 +6,7 @@ import {
   Home,
   Warehouse,
   PanelTop,
-  ArrowUpFromDot,
+  ArrowUpFromLine,
   Car,
   ExternalLink,
   ArrowRight,
@@ -14,7 +14,7 @@ import {
   ShieldCheck,
   ClipboardList,
   Wind,
-  Clock3,
+  Clock,
 } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { Button } from "@/components/ui/Button";
@@ -34,7 +34,7 @@ const AREAS = [
   { icon: Home, label: "Attic" },
   { icon: Warehouse, label: "Crawl Space" },
   { icon: PanelTop, label: "Walls" },
-  { icon: ArrowUpFromDot, label: "Roof" },
+  { icon: ArrowUpFromLine, label: "Roof" },
   { icon: Car, label: "Garage" },
 ];
 
@@ -277,7 +277,7 @@ export default function ApplicationInstallationPage() {
             </StaggerItem>
             <StaggerItem>
               <div className="h-full rounded-xl border border-border bg-card p-6">
-                <Clock3 className="h-6 w-6 text-primary" />
+                <Clock className="h-6 w-6 text-primary" />
                 <h3 className="mt-3 font-heading text-base font-semibold text-foreground">
                   3. Curing
                 </h3>

@@ -7,7 +7,7 @@ import {
   Wrench,
   DollarSign,
   Droplets,
-  Clock3,
+  Clock,
   GitCompare,
   Scale,
   ExternalLink,
@@ -77,7 +77,7 @@ const MODULES: Module[] = [
     videoLabel: "Manufacturer resource on moisture management with spray foam assemblies",
   },
   {
-    icon: Clock3,
+    icon: Clock,
     question: "What is the average lifespan of spray foam insulation?",
     answer:
       "Spray foam is generally considered a long-lasting insulation product, often cited by manufacturers as lasting the lifetime of the structure when properly installed, because unlike batt insulation it doesn't settle, sag, or compress over time. Actual longevity depends on installation quality and whether the foam is exposed to conditions (like direct UV light, if left uncovered) it wasn't designed for.",
@@ -161,7 +161,7 @@ export default function HomeownerEducationPage() {
                 <div className="lg:col-span-2">
                   <div className="flex items-start gap-3">
                     <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-primary/10">
-                      <m.icon className="h-4.5 w-4.5 text-primary" />
+                      <m.icon className="h-4 w-4 text-primary" />
                     </span>
                     <h2 className="font-heading text-xl font-semibold text-foreground">
                       {m.question}
