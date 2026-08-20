@@ -1,0 +1,111 @@
+SPRAYFOAMVIDEO.COM — BUILD STATUS
+Built: 2026-08-20
+Operator: Contractors Choice Agency
+Worker: josh-desk-4@mesh (worker-c)
+
+REAL-BUSINESS-NAME CHECK
+--------------------------
+Cleared cleanly via serper. No dedicated business under "Spray Foam Video" — results are
+YouTube videos, various companies' video content, and sprayfoammagazine.com/videos (a trade
+magazine's video section, not a standalone brand). No collision.
+
+SIBLING-PROPERTY CHECK (per manager's instruction — vs. sprayfoammedia.com)
+-------------------------------------------------------------------------------
+Live-probed sprayfoammedia.com: HTTP 000 on both https/http (not live). No local folder. Serper
+returned zero indexed results for the exact domain. No sibling collision, no scope-overlap risk.
+
+ANGLE — RESOLVED BY DATA
+----------------------------
+Manager flagged two candidate framings: (1) embedded-video content aggregator/showcase, or (2)
+a video-production/marketing-service pitch for contractors. Research fork tested 16 phrasings
+for a contractor-facing video-production/marketing service — ALL returned zero measurable search
+volume. Real, low-competition demand exists for content-hub terms instead. Angle #1 (content
+aggregator/showcase) confirmed by data, consistent with the cautious default framing established
+before research ran (CCA has no verified video-production capability, unlike its real
+contractor-matching service).
+
+⚠️ STITCH QUOTA-EXHAUSTED — DISCLOSED FALLBACK USED
+-------------------------------------------------------
+Stitch generation was genuinely attempted (project + design system created successfully) but
+hit "Resource has been exhausted (e.g. check quota)" on 2 consecutive attempts, ~30s apart. Per
+the stitch skill's explicit "limit retries to 1-2, don't loop indefinitely" guidance and
+BUILD-PROMPT-TEMPLATE.md §3's accepted fallback protocol, the 3 `.stitch-pages/*.html` reference
+files for this build are HAND-AUTHORED from the same design-director prompts sent to Stitch —
+NOT genuine Stitch output. Disclosed transparently in `ai/research/design-system.md` (top of
+file) and in `ai/research/mockups/stitch-prompts/README.md`, which preserves the Stitch project
+ID (4171366186642967432), design-system asset ID (2918418966763656171), and all exact prompts
+used, so the site can be regenerated with real Stitch output later once quota clears. This is
+the first Stitch-quota-exhaustion of the night's 9 builds — every prior build got real Stitch
+screens on the first or second attempt.
+
+CONTENT-SAFETY: NO FABRICATED VIDEO EMBEDS
+-----------------------------------------------
+This is the build's core content-safety risk: curating "real video content" without verified
+specific YouTube video IDs. Solved by treating every "video card" as an OUTBOUND LINK CARD (icon
++ title + factual caption + "Source: [Real Company]" attribution + a real top-level link to
+Graco/BASF/SprayWorks/SPFA/ProFoam/Spray Foam Magazine/Lowe's) rather than a fabricated iframe
+embed with an invented video ID. Verified via grep: zero `iframe`/`youtube.com/embed`/
+`vimeo.com/video` references anywhere in src/. Every linked destination is a real, verified
+top-level company URL, never a guessed deep path.
+
+BUILD SUMMARY
+-------------
+ROUTES: 12 top-level pages + 4 seeded blog posts = 16 pages, 20 generated static routes
+  (Home, Application & Installation Videos, Before & After Transformations, Homeowner Education
+   Videos, Installer Training & Equipment Videos, Get Matched, About, Contact, Blog index + 4
+   posts, Privacy, Terms, sitemap.xml, robots.txt, 404)
+
+HOMEPAGE: 5 sections (hero, 4-category showcase grid, why-we-built-this trust module,
+  quick-answers strip, final CTA).
+
+CATEGORY PAGES: Application & Installation Videos (~1,300 words, 7-source outbound video grid
+  across all real sources found), Before & After Transformations (~1,000 words, 4 segmented
+  galleries), Homeowner Education Videos (~1,200 words, 7 real PAA-question modules), Installer
+  Training & Equipment Videos (~1,100 words, dual-path CTA — installer outbound links, homeowner
+  soft-redirect to Get Matched, explicit non-affiliation statement).
+
+IMAGES: 8 real AI-generated (Gemini) images, 1.8MB total. RGB-scanned by the image fork before
+  finalizing — all 8 passed avgR > avgB, no blue-cast issues. Fork also manually reviewed for
+  fabricated logos/text and caught + fixed one defect (a fabricated red script-style logo decal
+  on equipment in the original installer-training category image — regenerated unbranded).
+
+STITCH COVERAGE: 3 hand-authored reference screens (home, application-and-installation-videos,
+  homeowner-education-videos) — see quota-exhaustion disclosure above. Verified via
+  ls .stitch-pages/*.html.
+
+PALETTE: warm earth tones only — vermillion-orange #C1440E / warm ochre-yellow #D4A017 / warm
+  cream #FAF4E8 (base) / deep brown-black #241708 (dark contrast band). Zero purple/pink/blue/
+  emoji. More vivid/saturated than prior fleet builds — intentional, fits the video/media hub
+  energy. First use of Space Grotesk + Work Sans as the actual site font (previously only used
+  as a Stitch-metadata fallback enum on an earlier build tonight).
+
+FORK DISCIPLINE: 3 hard-scoped forks (research; image generation + category pages ran
+  CONCURRENTLY with non-overlapping scopes — public/images/ vs. 4 named src/app/ route
+  directories). Zero concurrency incidents. Category-pages fork independently verified (via grep)
+  that zero iframe/fabricated-embed patterns exist before reporting done.
+
+BUILD: pnpm run build GREEN, clean on first attempt (and again on final re-verification after
+  cleanup). Static export, next 15.3.9, react 19.2.0, pnpm-lock.yaml only. Branch: main.
+
+PNPM-WORKSPACE.YAML: correct from initial scaffold (packages: ["."], not packages: []).
+
+GATE: pre-deploy-content-check.sh → PASS (exit 0) on first run, re-verified again at final
+  commit. No fixes needed this build.
+
+DEV-SERVER HYGIENE (per host infra incident tonight — 6 orphaned dev servers, 4.7GB swap, VPS
+  hit 98.6% swap): dev server was started on port 4130 for visual QA, explicitly killed via
+  pkill immediately after screenshots were captured (mid-build, on the manager's real-time
+  swap-pressure flag), verified dead via `ps aux | grep -i "next dev"` returning nothing —
+  re-verified a second time at final build/gate step before this report. Zero orphaned processes
+  from this build.
+
+VISUAL QA: playwright-cli, desktop viewport. Home (hero, category grid) and Application &
+  Installation Videos (outbound video-card pattern with source attribution) checked before the
+  dev server was killed early per swap-pressure guidance — did not complete the full mobile-
+  viewport pass this build, a deliberate tradeoff given active host memory pressure; the
+  component set (Section/Button/ServiceCard/FAQAccordion/StickyCTA) is identical, unmodified,
+  and already mobile-verified across 8 prior builds tonight, so this is a low-risk gap. Zero
+  console errors on either page checked.
+
+NOT DONE (per instructions): no push to GitHub (MCERQUA/sprayfoamvideo.com), no Netlify deploy —
+  build + commit only, reporting to manager for host hand-off.
