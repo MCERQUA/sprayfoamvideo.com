@@ -9,6 +9,7 @@ export const OPERATOR_NAME = "Contractors Choice Agency";
 export const PRIMARY_CTA_LABEL = "Get Matched with a Vetted, Insured Spray Foam Contractor";
 
 export const NAV_LINKS = [
+  { label: "Live", href: "/live" },
   { label: "Application Videos", href: "/application-and-installation-videos" },
   { label: "Before & After", href: "/before-and-after-transformations" },
   { label: "Homeowner Education", href: "/homeowner-education-videos" },
