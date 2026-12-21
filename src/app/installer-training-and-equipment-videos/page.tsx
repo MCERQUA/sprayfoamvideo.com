@@ -6,7 +6,6 @@ import {
   Wrench,
   ExternalLink,
   ArrowRight,
-  Phone,
   ShieldCheck,
   Info,
   BookOpen,
@@ -17,7 +16,6 @@ import { Section } from "@/components/ui/Section";
 import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChildren";
-import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Installer Training & Equipment Videos",
@@ -299,15 +297,6 @@ export default function InstallerTrainingPage() {
             <div className="mt-6 flex flex-col sm:flex-row gap-4">
               <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
                 Get Matched with a Vetted, Insured Spray Foam Contractor
-              </Button>
-              <Button
-                href={`tel:${PHONE_TEL}`}
-                size="lg"
-                variant="outline"
-                className="border-charcoal-foreground/30 text-charcoal-foreground hover:border-accent hover:text-accent"
-                icon={Phone}
-              >
-                Call {PHONE_DISPLAY}
               </Button>
             </div>
           </FadeIn>

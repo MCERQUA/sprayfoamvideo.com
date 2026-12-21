@@ -10,7 +10,6 @@ import {
   Car,
   ExternalLink,
   ArrowRight,
-  Phone,
   ShieldCheck,
   ClipboardList,
   Wind,
@@ -21,7 +20,6 @@ import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChildren";
 import { FAQAccordion } from "@/components/ui/FAQAccordion";
-import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Spray Foam Application & Installation Videos",
@@ -342,15 +340,6 @@ export default function ApplicationInstallationPage() {
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
               Get Matched with a Vetted, Insured Spray Foam Contractor
-            </Button>
-            <Button
-              href={`tel:${PHONE_TEL}`}
-              size="lg"
-              variant="outline"
-              className="border-charcoal-foreground/30 text-charcoal-foreground hover:border-accent hover:text-accent"
-              icon={Phone}
-            >
-              Call {PHONE_DISPLAY}
             </Button>
           </div>
         </FadeIn>

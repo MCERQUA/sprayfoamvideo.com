@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { Section } from "@/components/ui/Section";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { ContactForm } from "@/components/forms/ContactForm";
-import { PHONE_DISPLAY, PHONE_TEL, EMAIL, HQ_ADDRESS } from "@/lib/constants";
+import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Contact SprayFoamVideo",
   description:
-    "Get in touch with SprayFoamVideo, a Contractors Choice Agency resource. Call 844-967-5247 or send a message.",
+    "Get in touch with SprayFoamVideo, a Contractors Choice Agency resource. Send a message.",
   alternates: { canonical: "/contact" },
 };
 
@@ -39,22 +39,13 @@ export default function ContactPage() {
             <div>
               <h2 className="font-heading text-lg font-semibold">Direct Contact</h2>
             </div>
-            <a href={`tel:${PHONE_TEL}`} className="flex items-center gap-3 hover:text-accent transition-colors cursor-pointer">
-              <Phone className="h-5 w-5 shrink-0 text-accent" /> {PHONE_DISPLAY}
-            </a>
-            <a href={`mailto:${EMAIL}`} className="flex items-center gap-3 hover:text-accent transition-colors cursor-pointer">
-              <Mail className="h-5 w-5 shrink-0 text-accent" /> {EMAIL}
-            </a>
             <div className="flex items-start gap-3">
               <MapPin className="h-5 w-5 shrink-0 mt-0.5 text-accent" />
               <span>{HQ_ADDRESS}</span>
             </div>
             <div className="pt-4 border-t border-charcoal-foreground/15 text-sm text-charcoal-foreground/70">
               Represent a company or organization featured on this site and want a credit
-              corrected or content removed? Reach out at{" "}
-              <a href={`mailto:${EMAIL}`} className="text-accent underline underline-offset-2">
-                {EMAIL}
-              </a>{" "}
+              corrected or content removed? Reach out through the contact form on this page
               and we&apos;ll take care of it promptly.
             </div>
           </FadeIn>

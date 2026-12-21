@@ -69,12 +69,6 @@ const organizationJsonLd = {
     name: "Contractors Choice Agency",
     url: "https://contractorschoiceagency.com",
   },
-  contactPoint: {
-    "@type": "ContactPoint",
-    telephone: "+1-844-967-5247",
-    email: "josh@contractorschoiceagency.com",
-    contactType: "customer service",
-  },
   address: {
     "@type": "PostalAddress",
     streetAddress: "12220 E Riggs Rd",
