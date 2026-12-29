@@ -334,12 +334,12 @@ export default function ApplicationInstallationPage() {
             Watched Enough to Know You Want It Done Right?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            Get matched with a vetted, insured spray foam contractor near you — free, no
+            Get matched with an independent spray foam contractor near you — free, no
             obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
-              Get Matched with a Vetted, Insured Spray Foam Contractor
+              Get Matched with an Independent Spray Foam Contractor
             </Button>
           </div>
         </FadeIn>

@@ -73,7 +73,7 @@ export default function AboutPage() {
               <ShieldCheck className="mx-auto h-9 w-9 text-primary" />
               <h3 className="mt-3 font-heading font-semibold text-foreground">Real Matching Service</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Contractors Choice Agency (CCA) helps homeowners get matched with vetted, insured
+                Contractors Choice Agency (CCA) helps homeowners get matched with independent
                 spray foam contractors — a real, separate service from this content hub.
               </p>
             </FadeIn>
@@ -100,7 +100,7 @@ export default function AboutPage() {
             <a href="/get-matched" className="text-primary underline underline-offset-2">
               Get Matched
             </a>{" "}
-            — connecting you with a vetted, insured contractor from CCA&apos;s network.
+            — connecting you with an independent contractor from CCA&apos;s network.
           </p>
         </FadeIn>
       </Section>

@@ -292,11 +292,11 @@ export default function InstallerTrainingPage() {
             </h2>
             <p className="mt-3 text-charcoal-foreground/80 leading-relaxed">
               If you landed here as a homeowner, you&apos;re in the wrong place — get matched with
-              a vetted, insured spray foam contractor instead.
+              an independent spray foam contractor instead.
             </p>
             <div className="mt-6 flex flex-col sm:flex-row gap-4">
               <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
-                Get Matched with a Vetted, Insured Spray Foam Contractor
+                Get Matched with an Independent Spray Foam Contractor
               </Button>
             </div>
           </FadeIn>

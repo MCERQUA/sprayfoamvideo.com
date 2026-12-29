@@ -60,7 +60,7 @@ const MODULES: Module[] = [
     icon: DollarSign,
     question: "How much does it cost to spray foam 1,000 or 2,000 square feet?",
     answer:
-      "Cost depends on square footage, whether you choose open-cell or closed-cell foam (closed-cell costs more per board foot but delivers a higher R-value per inch), the thickness applied, and your region. Rather than quote a single number that won't match every home, the honest answer is that pricing varies enough by project that a real quote from a local, insured contractor is the only reliable way to know your actual cost.",
+      "Cost depends on square footage, whether you choose open-cell or closed-cell foam (closed-cell costs more per board foot but delivers a higher R-value per inch), the thickness applied, and your region. Rather than quote a single number that won't match every home, the honest answer is that pricing varies enough by project that a real quote from a local contractor is the only reliable way to know your actual cost.",
     source: "SPFA",
     href: "https://www.sprayfoam.org",
     videoLabel: "Association-published overview of spray foam cost factors",
@@ -292,12 +292,12 @@ export default function HomeownerEducationPage() {
             Have More Questions Than a Video Can Answer?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            Get matched with a vetted, insured spray foam contractor who can walk your specific
+            Get matched with an independent spray foam contractor who can walk your specific
             space — free, no obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
-              Get Matched with a Vetted, Insured Spray Foam Contractor
+              Get Matched with an Independent Spray Foam Contractor
             </Button>
           </div>
         </FadeIn>

@@ -143,7 +143,7 @@ export default function LivePage() {
           <div className="text-center">
             <h2 className="text-2xl font-bold sm:text-3xl">Hiring for a foam project?</h2>
             <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
-              Get matched with a vetted, insured spray foam contractor in your area.
+              Get matched with an independent spray foam contractor in your area.
             </p>
             <div className="mt-6">
               <Button href="/get-matched">Get Matched</Button>

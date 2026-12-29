@@ -19,7 +19,7 @@ import { ServiceCard } from "@/components/ui/ServiceCard";
 export const metadata: Metadata = {
   title: "See Spray Foam Insulation in Action",
   description:
-    "Real application, training, and before/after spray foam video content — curated in one place, credited to its real sources. Get matched with a vetted, insured contractor.",
+    "Real application, training, and before/after spray foam video content — curated in one place, credited to its real sources. Get matched with an independent contractor.",
   alternates: { canonical: "/" },
 };
 
@@ -95,7 +95,7 @@ export default function HomePage() {
                 variant="outline"
                 className="border-charcoal-foreground/30 text-charcoal-foreground hover:border-accent hover:text-accent"
               >
-                Get Matched with a Vetted Contractor
+                Get Matched with an Independent Contractor
               </Button>
             </div>
           </FadeIn>
@@ -132,7 +132,7 @@ export default function HomePage() {
               production companies, you won&apos;t find a fake portfolio here.
             </p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              What CCA actually does is real: matching homeowners with vetted, insured spray
+              What CCA actually does is real: matching homeowners with independent spray
               foam contractors. Once you&apos;ve seen enough to know what you want,{" "}
               <Link href="/get-matched" className="text-primary font-medium hover:underline">
                 Get Matched
@@ -186,7 +186,7 @@ export default function HomePage() {
             Ready to Talk to Someone?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            Get matched with a vetted, insured spray foam contractor near you — free, no
+            Get matched with an independent spray foam contractor near you — free, no
             obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">

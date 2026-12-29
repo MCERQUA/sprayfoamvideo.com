@@ -8,15 +8,15 @@ import { LeadForm } from "@/components/forms/LeadForm";
 import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Get Matched With a Vetted, Insured Spray Foam Contractor",
+  title: "Get Matched With an Independent Spray Foam Contractor",
   description:
-    "Tell us about your project. We'll connect you with a licensed, insured spray foam contractor from the Contractors Choice Agency network.",
+    "Tell us about your project. We'll connect you with an independent spray foam contractor from the Contractors Choice Agency network.",
   alternates: { canonical: "/get-matched" },
 };
 
 const STEPS = [
   { title: "Tell Us Your Project", description: "A few quick details about your space and location." },
-  { title: "We Match You", description: "We connect you with a vetted, insured spray foam contractor from our network." },
+  { title: "We Match You", description: "We connect you with an independent spray foam contractor from our network." },
   { title: "Get Your Quote", description: "No obligation. You stay in control of the decision." },
 ];
 
@@ -24,7 +24,7 @@ const FAQS = [
   {
     question: "Is this a video-production service?",
     answer:
-      "No. SprayFoamVideo curates real third-party video content to help you learn about spray foam insulation. Get Matched connects you with an insured spray foam contractor who does the actual installation work — a completely separate, real CCA service.",
+      "No. SprayFoamVideo curates real third-party video content to help you learn about spray foam insulation. Get Matched connects you with an independent spray foam contractor who does the actual installation work — a completely separate, real CCA service.",
   },
   {
     question: "Does this cost anything?",
@@ -62,11 +62,11 @@ export default function GetMatchedPage() {
             <ShieldCheck className="h-4 w-4 text-accent" /> Free. No obligation.
           </span>
           <h1 className="mt-6 font-heading text-4xl sm:text-5xl font-semibold text-charcoal-foreground">
-            Get Matched With a Vetted, Insured Spray Foam Contractor
+            Get Matched With an Independent Spray Foam Contractor
           </h1>
           <p className="mt-5 text-charcoal-foreground/80 leading-relaxed">
-            Watched enough to know what you want? Every contractor in our network is licensed,
-            insured, and vetted before you ever hear from them.
+            Watched enough to know what you want? We can put you in
+            touch with an independent contractor from our network.
           </p>
         </FadeIn>
       </Section>
@@ -98,10 +98,10 @@ export default function GetMatchedPage() {
         <FadeIn className="mx-auto max-w-2xl text-center">
           <ul className="inline-flex flex-col gap-2 text-left">
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> License verified before you ever hear from them
+              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> An independent spray foam contractor contacts you
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> General liability &amp; workers&apos; comp confirmed
+              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> Ask to see their license and proof of insurance
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
               <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> You still make the final call — no obligation to hire
