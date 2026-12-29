@@ -331,7 +331,7 @@ export default function ApplicationInstallationPage() {
         <FadeIn className="mx-auto max-w-2xl">
           <ShieldCheck className="mx-auto h-10 w-10 text-accent" />
           <h2 className="mt-4 font-heading text-3xl sm:text-4xl font-semibold text-charcoal-foreground">
-            Watched Enough to Know You Want It Done Right?
+            Watched Enough?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
             Get matched with an independent spray foam contractor near you — free, no

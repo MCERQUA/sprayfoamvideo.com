@@ -87,7 +87,7 @@ const MODULES: Module[] = [
     icon: GitCompare,
     question: "Open cell vs. closed cell — what's the real difference?",
     answer:
-      "Open-cell foam is lighter, less expensive, and more flexible, with a lower R-value per inch — it's a good fit for interior wall cavities and sound dampening. Closed-cell foam is denser, costs more, delivers a higher R-value per inch, and adds structural rigidity and a degree of moisture resistance, which is why it's common in roof decks and exterior applications. Neither is universally &quot;better&quot; — the right choice depends on the application.",
+      "Open-cell foam is lighter, less expensive, and more flexible, with a lower R-value per inch — it's a good fit for interior wall cavities and sound dampening. Closed-cell foam is denser, costs more, delivers a higher R-value per inch, and adds structural rigidity and a degree of moisture resistance, which is why it's common in roof decks and exterior applications. Neither is universally better — the right choice depends on the application.",
     source: "SprayWorks",
     href: "https://sprayworksequipment.com",
     videoLabel: "Side-by-side video comparison of open-cell and closed-cell application",

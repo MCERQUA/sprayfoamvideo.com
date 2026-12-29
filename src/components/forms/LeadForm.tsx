@@ -163,7 +163,7 @@ export function LeadForm({ className }: { className?: string }) {
         </p>
       )}
       <p className="mt-3 text-xs text-muted-foreground">
-        No spam. No obligation. Just a properly-equipped job.
+        No spam. No obligation.
       </p>
     </form>
   );
